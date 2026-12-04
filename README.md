@@ -8,7 +8,7 @@ AI & automation engineer. I build LLM agents, RAG systems and production tooling
 |---|---|---|---|
 | [Field-technician assistant](projects/field-technician-assistant.md) | RAG over 270 service manuals, offline-first PWA, MCP server | Prototype | hit@5 81% vs 59.5% keyword; wrong citation codes 354 → 0 |
 | [Warranty Insights "Ask"](projects/warranty-insights-ask.md) | LangGraph text-to-SQL with SQL guard and grounding check | Pilot | 0 ungrounded numbers; 60/60 adversarial cases blocked |
-| [Agent Dash](projects/agent-dash.md) | Control plane for AI agents: tasks, budgets, approvals | Personal use | 370 commits in 8 days; 17 review findings fixed test-first |
+| [Agent Dash](projects/agent-dash.md) | Control plane for AI agents: tasks, budgets, approvals | Personal use | 17 review findings fixed test-first |
 | [Bunki workflow](projects/bunki-workflow.md) | Multi-role Claude Code workflow with plan approval and a ledger | Workflow | 38 plans across 22 projects, 0 abandoned |
 | [LLM catalogue enrichment benchmark](projects/catalogue-enrichment-benchmark.md) | Enriching e-commerce parts data with LLMs | Benchmark | Batching cut cost 1.5–2.3× |
 | [Change-triage ML engine](projects/change-triage-engine.md) | Precedent matching + TF-IDF | Shipped, auto-file off | 91.5% walk-forward agreement |
@@ -39,7 +39,7 @@ An offline-first assistant that answers technicians' questions from 270 service 
 Plain-English questions over warranty data. A LangGraph text-to-SQL agent routes from a small to a large model, every query passes an sqlglot guard, and a grounding check rejects any number that isn't in the result. On a 76-question golden set, accuracy rose from 21.6% to 60.8% on dev and from 4% to 44% on holdout, with zero ungrounded numbers and zero crashes. The 90% target wasn't met, and the page says why. All 60 adversarial cases were blocked.
 
 ### [Agent Dash](projects/agent-dash.md)
-A Node/TypeScript/React control plane for running AI agents like a small organisation. It has an org chart, atomic task checkout, budgets (warning at 80%, auto-pause at 100%), an approvals inbox, cron, Windows process supervision, and a CEO console that delegates work, over ACP and MCP. It took 370 commits in 8 days. The review came back NO-GO with 17 findings, and all were fixed with tests written to fail first.
+A Node/TypeScript/React control plane for running AI agents like a small organisation. It has an org chart, atomic task checkout, budgets (warning at 80%, auto-pause at 100%), an approvals inbox, cron, Windows process supervision, and a CEO console that delegates work, over ACP and MCP. The review came back NO-GO with 17 findings, and all were fixed with tests written to fail first.
 
 ### [Bunki workflow](projects/bunki-workflow.md)
 How I build with Claude Code. Separate researcher, coder, tester, reviewer and runner roles, a `/plan` step that waits for approval, and a ledger of every plan. 38 plans across 22 projects: 4 went through clean, 34 were corrected along the way, and none were abandoned. Reviews recorded 25 findings, including at least 7 NO-GOs that were fixed before release.
