@@ -1,5 +1,7 @@
 AI & automation engineer. I build LLM agents, RAG systems and production tooling at PACCAR (Kenworth · Peterbilt), working AI-first with a multi-agent coding workflow and independent review gates.
 
+LinkedIn: https://www.linkedin.com/in/bhanuka-samarakkody
+
 > **About these write-ups.** Most of my work is internal. The projects below are described without proprietary code, data, system names, people or customers. Numbers are real; where a target was missed, the page says so. Code you can run is in the [public projects](#public-projects-you-can-run) section.
 
 ## At a glance
