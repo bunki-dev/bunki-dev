@@ -25,7 +25,7 @@ flowchart TB
   Q -- atomic checkout --> A1[Agent]
   Q -- atomic checkout --> A2[Agent]
   A1 <-- ACP / MCP --> CP[Control plane]
-  A2 <-- ACP / MCP --> CP
+  A2 <-- ACP / MCP --> CP[Control plane]
   CP --> B{Budget<br/>80% warn, 100% pause}
   CP --> AP[Approvals inbox] --> H[Human]
   SUP[Process supervisor] --> A1
@@ -36,10 +36,11 @@ flowchart TB
 ## Results
 | Measure | Result |
 |---|---|
-| Commits | 370 in 8 days |
 | Review findings | 17 (NO-GO), all fixed |
 | Time to ready | 1.6 s |
 | Time to first text | 119 s |
+
+No commit count is given: this project has no public repo, so there is no commit history to check a count against.
 
 ## Hard problems
 - **Review said NO-GO.** The independent review found 17 issues. Each was fixed with a test written to fail first, then made to pass.
